@@ -15,13 +15,11 @@ __pycache__/
 .pytest_cache/
 
 # Env files
-.env
-.env.local
 !.env.example
 
 # OS / editor
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
 *.log
+config.bat
